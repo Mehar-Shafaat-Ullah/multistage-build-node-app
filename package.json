@@ -1,0 +1,16 @@
+{
+  "name": "docker-multistage-demo",
+  "version": "1.0.0",
+  "description": "Simple Node.js app to demonstrate Docker multistage build",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'No build step, just simulating one'"
+  },
+  "author": "You",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
